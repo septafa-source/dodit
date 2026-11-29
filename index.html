@@ -13,19 +13,25 @@
       overflow: hidden;
       background: #f4f6f8;
     }
-    iframe {
+    .frame-wrap {
+      position: relative;
       width: 100%;
       height: 100%;
+      overflow: hidden;
+    }
+    .frame-wrap iframe {
+      position: absolute;
+      top: -48px;
+      left: 0;
+      width: 100%;
+      height: calc(100% + 48px);
       border: none;
-      display: block;
     }
   </style>
 </head>
 <body>
-  <iframe
-    src="https://script.google.com/macros/s/AKfycbxkFn3Ldhi0kxPgncg0_cTmS_iYysQ6DRFrrlhcYyfhERlfvZp-y5jAAiPW7vkZaw3x/exec"
-    allow="clipboard-read; clipboard-write"
-    loading="eager">
-  </iframe>
+  <div class="frame-wrap">
+    <iframe src="https://script.google.com/macros/s/AKfycbxkFn3Ldhi0kxPgncg0_cTmS_iYysQ6DRFrrlhcYyfhERlfvZp-y5jAAiPW7vkZaw3x/exec" loading="eager"></iframe>
+  </div>
 </body>
 </html>
